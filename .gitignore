@@ -69,14 +69,3 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
-
-# LFS files (they're stored differently but this is for safety)
-*.psd
-*.zip
-*.mp4
-*.pdf
-
-# Other ignores as before...
-node_modules/
-.env
-.DS_Store
